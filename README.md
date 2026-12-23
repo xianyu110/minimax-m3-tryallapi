@@ -2,6 +2,8 @@
 
 > **MiniMax M3**（TryAllAPI 模型 ID：`MiniMax-M3`）是 Minimax 的对话模型。价格接口标签为「对话 / 工具」。广场描述称其为 M 系最新语言模型，适合 Agent 推理、工具调用、编码与长上下文任务。本文记录如何通过聚合站 **[TryAllAPI](https://tryallapi.com/)**，从模型广场 / 价格页选型、读基价与分组倍率，到 `POST /v1/chat/completions` 的完整接入流程。价格与分组倍率取数 **2026-10-26（北京）**，**以页面实时为准**；示例仅为请求形态说明，未跑通真实长任务计费。
 
+> 📊 **实测汇总**：本文模型 `MiniMax-M3` 的实时价格、分组倍率与模型广场实操截图核验见 [tryallapi-hub 专页](https://xianyu110.github.io/tryallapi-hub/models/MiniMax-M3.html)；全部 278 个在架模型目录见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **Keywords:** MiniMax M3 · MiniMax-M3 · TryAllAPI · OpenAI 兼容 · `/v1/chat/completions`
 
 ---
@@ -192,6 +194,7 @@ TryAllAPI 上是 **`MiniMax-M3`**。请求体 `"model"` 填该字符串。
 | --- | --- |
 | TryAllAPI 首页 | [https://tryallapi.com/](https://tryallapi.com/) |
 | 注册试用（aff） | [https://tryallapi.com/register?aff=5A6A](https://tryallapi.com/register?aff=5A6A) |
+| 实测汇总（本文模型） | [tryallapi-hub · MiniMax-M3](https://xianyu110.github.io/tryallapi-hub/models/MiniMax-M3.html) |
 | 价格页 | [tryallapi.com/pricing](https://tryallapi.com/pricing) |
 
 价格取数 2026-10-26（北京），以页面实时为准。
